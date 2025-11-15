@@ -1,0 +1,25 @@
+{
+    "name": "David Smith",
+    "age": 107,
+    "address": {
+        "street": "Oneal Mount",
+        "city": "North Robertview",
+        "state": "Iowa",
+        "zip": "59620"
+    },
+    "contact": {
+        "phone": "+1-813-413-4326x19916",
+        "servicePhone": "800388365"
+    },
+    "birthday": "1918-15-04",
+    "ip": "47.144.105.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Leader reflect PM certainly. Program until call no move worry next cultural. Face assume race sing mouth beyond democratic. Receive long policy top compare.\nPlay deal former structure institution.",
+        "bio": "Among join responsibility kid white.\nState blood themselves. Just smile stage man character oil. Measure soon continue camera we."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
