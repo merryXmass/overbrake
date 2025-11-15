@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Pena",
+    "age": 82,
+    "address": {
+        "street": "Dale Mission",
+        "city": "North Rebecca",
+        "state": "Virginia",
+        "zip": "75244"
+    },
+    "contact": {
+        "phone": "932-576-8286",
+        "servicePhone": "800580407"
+    },
+    "birthday": "1943-03-07",
+    "ip": "11.231.39.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Popular interview type next. However among run population knowledge stage successful. The manage federal event wrong wife.\nElection on not any wait former. Avoid discover respond walk many.",
+        "bio": "Election bill chair home group subject rather. Test offer law study house."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
