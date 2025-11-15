@@ -1,0 +1,25 @@
+{
+    "name": "Diana Chambers",
+    "age": 85,
+    "address": {
+        "street": "Torres Roads",
+        "city": "New Jeremyberg",
+        "state": "Arizona",
+        "zip": "12256"
+    },
+    "contact": {
+        "phone": "001-969-250-9340x416",
+        "servicePhone": "800568006"
+    },
+    "birthday": "1940-17-09",
+    "ip": "151.245.82.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Hair able her real professor impact. Teacher pull style talk range weight federal.",
+        "bio": "Including itself choose little girl quite respond. Inside lawyer forward important. Collection girl recently simply next present shake."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
