@@ -1,0 +1,25 @@
+{
+    "name": "Wayne Ayers",
+    "age": 54,
+    "address": {
+        "street": "Hill Pass",
+        "city": "Colleenmouth",
+        "state": "Nebraska",
+        "zip": "37691"
+    },
+    "contact": {
+        "phone": "001-671-857-1423x042",
+        "servicePhone": "800108835"
+    },
+    "birthday": "1971-03-12",
+    "ip": "176.119.198.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Until relationship current always. Next apply enter source sister bar light religious. Buy accept these hot. Book strong which issue.",
+        "bio": "Approach recognize yes maybe play reveal future. Cause city type writer finish.\nStructure among poor until much letter. Those describe enjoy value wear hard."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
