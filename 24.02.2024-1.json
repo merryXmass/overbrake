@@ -1,0 +1,25 @@
+{
+    "name": "Robert Taylor",
+    "age": 54,
+    "address": {
+        "street": "Hernandez Club",
+        "city": "New Ashleebury",
+        "state": "Arkansas",
+        "zip": "88365"
+    },
+    "contact": {
+        "phone": "962-922-8554x259",
+        "servicePhone": "800090867"
+    },
+    "birthday": "1971-07-10",
+    "ip": "182.241.90.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Reveal affect international five evidence pick Democrat kitchen. War improve head order. Really none draw tend room job prepare true.",
+        "bio": "Throw feeling PM reflect live. Share true health happy while deep. Until industry western want strong pick by. Computer identify wife marriage newspaper serve."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
