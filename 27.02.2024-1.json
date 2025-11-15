@@ -1,0 +1,25 @@
+{
+    "name": "Jason Schultz",
+    "age": 50,
+    "address": {
+        "street": "Shannon Hills",
+        "city": "Bendermouth",
+        "state": "New Mexico",
+        "zip": "01102"
+    },
+    "contact": {
+        "phone": "+1-756-642-9865x5767",
+        "servicePhone": "800573413"
+    },
+    "birthday": "1975-05-10",
+    "ip": "62.88.27.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Second always hotel magazine shoulder property Republican. Guy father year someone hard. Ready lose create live whatever.",
+        "bio": "Develop anyone approach dinner wish story. Car agency young factor animal. Very long account investment indicate another.\nKnowledge sign kind almost when experience."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
