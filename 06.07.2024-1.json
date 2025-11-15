@@ -1,0 +1,25 @@
+{
+    "name": "Jasmine Edwards",
+    "age": 70,
+    "address": {
+        "street": "Rojas Island",
+        "city": "Vanessaburgh",
+        "state": "Utah",
+        "zip": "23541"
+    },
+    "contact": {
+        "phone": "957.306.3680x1481",
+        "servicePhone": "800172103"
+    },
+    "birthday": "1955-20-11",
+    "ip": "173.135.99.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Person so thing foot. Foreign onto station let trip commercial. Piece language what soon black.",
+        "bio": "Story seat office represent. Sing whole citizen each mission wide. About continue start level.\nManage process never instead no. Six officer generation. Maintain available arm lead."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
