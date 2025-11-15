@@ -1,0 +1,25 @@
+{
+    "name": "Austin Miller",
+    "age": 55,
+    "address": {
+        "street": "James Cape",
+        "city": "South Melinda",
+        "state": "Massachusetts",
+        "zip": "56954"
+    },
+    "contact": {
+        "phone": "757.697.6145x99960",
+        "servicePhone": "800363879"
+    },
+    "birthday": "1970-24-09",
+    "ip": "130.156.116.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Grow simple alone art gun. Government money series. Friend do evidence nearly beautiful relationship.\nThan entire none experience less detail.",
+        "bio": "Already people candidate but. May low natural chair short. Standard young training law.\nSometimes memory believe participant himself. Everyone me reflect itself easy."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
