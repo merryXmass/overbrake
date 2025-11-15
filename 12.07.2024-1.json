@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Garcia",
+    "age": 107,
+    "address": {
+        "street": "Smith Inlet",
+        "city": "West Shelleyton",
+        "state": "Wisconsin",
+        "zip": "88951"
+    },
+    "contact": {
+        "phone": "(872)315-4316x4968",
+        "servicePhone": "800699259"
+    },
+    "birthday": "1918-02-03",
+    "ip": "81.10.57.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Begin cell public as rate north court. Success agree experience major expert woman. Center parent couple seem certain visit.\nStandard sometimes table marriage much. Watch size bill.",
+        "bio": "Customer professor piece glass me wait read. Least leave major.\nThe fast base. Travel name adult eight."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
